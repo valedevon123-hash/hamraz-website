@@ -1,3 +1,4 @@
+import Enamad from "@/components/Enamad";
 
 const features = [
   {
@@ -492,7 +493,7 @@ export default function Home() {
               همراه تو در مسیر رشد و مراقبت از خود 💜
             </p>
           </div>
-
+          <Enamad />
           <div className="flex flex-wrap justify-center gap-6 text-sm text-zinc-500">
             <a href="#home" className="hover:text-[#7C5CFF]">خانه</a>
             <a href="#features" className="hover:text-[#7C5CFF]">امکانات</a>
