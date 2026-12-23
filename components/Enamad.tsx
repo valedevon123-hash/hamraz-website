@@ -4,7 +4,7 @@ export default function Enamad() {
 
     return (
         <a
-            href={`https://trustseal.enamad.ir/?id=451889&Code=${code}`}
+            href={`https://trustseal.enamad.ir/?id=451889&code=${code}`}
             target="_blank"
             rel="noopener noreferrer"
         >

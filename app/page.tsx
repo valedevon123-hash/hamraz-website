@@ -250,7 +250,7 @@ export default function Home() {
           <h1 className="mt-7 text-4xl font-black leading-[1.5] tracking-tight text-zinc-900 sm:text-5xl lg:text-6xl">
             هر روز، یک قدم
             <br />
-            <span className="text-[#7C5CFF]">نزدیک‌تر به خودت</span>
+            <span className="text-[#7C5CFF]">نزدیک‌تر به هدفت</span>
           </h1>
 
           <p className="mt-6 max-w-lg text-base leading-9 text-zinc-500 sm:text-lg">
