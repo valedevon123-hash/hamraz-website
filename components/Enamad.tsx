@@ -6,7 +6,6 @@ export default function Enamad() {
         <a
             href={`https://trustseal.enamad.ir/?id=451889&code=${code}`}
             target="_blank"
-            rel="noopener noreferrer"
         >
             <img
                 src={`https://trustseal.enamad.ir/logo.aspx?id=451889&Code=${code}`}
